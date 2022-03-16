@@ -1,6 +1,6 @@
 Welcome to the webserv wiki!
 
-# Docs we're using
+# Docs which we're using
 
 Docs: [https://httpwg.org/specs/](https://httpwg.org/specs/)
 
