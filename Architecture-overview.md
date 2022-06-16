@@ -1,3 +1,8 @@
+# TODO::
+- Edit config structure
+- Describe how main classes handle connection
+- Write how request handle
+
 # Config structure
 
 Config is the mirror of nginx config file.
